@@ -43,7 +43,6 @@ function ListOfEmps() {
               <button onClick={()=>gotoEditEmpoyee(empObj)} className="bg-yellow-600 p-2 rounded-2xl text-white">
                 Edit
               </button>
-              <button className="bg-red-600 p-2 rounded-2xl text-white">Delete</button>
             </div>
           </div>
         ))}
