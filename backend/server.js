@@ -14,6 +14,7 @@ app.use(
   cors({
     origin: [
       "https://mern-week6.vercel.app",
+      "https://mern-week6-j83j62yhe-24eg105j43-engs-projects.vercel.app",
       "https://mern-week6-bpf5om0fl-24eg105j43-engs-projects.vercel.app",
       "http://localhost:5173"
     ],
