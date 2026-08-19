@@ -13,7 +13,7 @@ const app = exp();
 app.use(
   cors({
     origin: [
-      "https://mern-week6-hwppsg270-24eg105j43-engs-projects.vercel.app",
+      "https://mern-week6.vercel.app",
       "http://localhost:5173"
     ],
     methods: ["GET", "POST", "PUT", "DELETE", "OPTIONS"],
