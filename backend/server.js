@@ -12,10 +12,12 @@ const app = exp();
 //add cors middleware
 app.use(
   cors({
-    origin: [ "https://mern-week6-fwvfyt8ml-24eg105j43-engs-projects.vercel.app",
-      "http://localhost:5173"],
-    methods: ["GET", "POST", "PUT", "DELETE"],
-  }),
+    origin: [
+      "https://mern-week6-hwppsg270-24eg105j43-engs-projects.vercel.app",
+      "http://localhost:5173"
+    ],
+    methods: ["GET", "POST", "PUT", "DELETE", "OPTIONS"],
+  })
 );
 //body parser middleware
 app.use(exp.json());
